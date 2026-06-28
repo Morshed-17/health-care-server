@@ -1,0 +1,16 @@
+enum UserGender {
+  MALE
+  FEMALE
+}
+
+enum UserRole {
+  PATIENT
+  ADMIN
+  DOCTOR
+}
+
+enum UserStatus {
+  ACTIVE
+  INACTIVE
+  DELETED
+}
